@@ -1,0 +1,11 @@
+*{
+    text-align: center;
+}
+body{
+    background-color: grey;
+}
+
+button{
+    border-radius: 2px;
+    border:none;
+}
